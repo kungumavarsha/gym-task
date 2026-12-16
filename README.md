@@ -75,16 +75,26 @@ npm run preview
 
 ## Deployment Instructions
 
-`npm run build` outputs static HTML, CSS, JavaScript, and image assets to the `dist/` folder, which can be hosted on any static hosting provider or CDN:
+This application is deployed on **Vercel** using the production static output generated in `dist/`.
 
-1. Run the production build:
+### Deploy via Vercel Dashboard (Git Integration)
+1. Push the repository to GitHub, GitLab, or Bitbucket and import it in the **Vercel Dashboard**.
+2. Configure the project build settings:
+   - **Framework Preset**: `Vite`
+   - **Root Directory**: `advertisement`
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+3. Click **Deploy** — Vercel automatically builds and serves the static bundle with global CDN caching and compression enabled.
+
+### Deploy via Vercel CLI
+1. Install the Vercel CLI globally (if not already installed):
    ```bash
-   npm run build
+   npm install -g vercel
    ```
-2. Deploy the contents of `advertisement/dist/` to your target host:
-   - **Vercel / Netlify / Cloudflare Pages**: Set the root directory to `advertisement`, build command to `npm run build`, and publish/output directory to `dist`.
-   - **Static Web Server (Nginx / Apache / S3 + CloudFront)**: Upload `dist/` to your web root and serve `index.html` as the entry point.
-   - **Recommended Server Headers**: Enable **Brotli** or **Gzip** compression and set `Cache-Control: public, max-age=31536000, immutable` on hashed assets under `dist/assets/`.
+2. From the `advertisement/` directory, run:
+   ```bash
+   vercel --prod
+   ```
 
 ---
 
