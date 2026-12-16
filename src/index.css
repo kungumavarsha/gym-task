@@ -1,0 +1,128 @@
+:root {
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Core Brand & Neutral Tokens */
+  --nav-bg: #1e1d24;
+  --nav-btn: #33323a;
+  --hero-purple: #5b4d8c;
+  --hero-purple-dark: #453870;
+  --shield-top: #8b80c7;
+  --shield-bottom: #5c5385;
+
+  --text-primary: #1a1b25;
+  --text-secondary: #686b7a;
+  --text-muted: #8b8f9e;
+
+  --surface-white: #ffffff;
+  --surface-about: #dddbe6;
+  --surface-dark: #090d1b;
+  --surface-dark-2: #121833;
+
+  /* Pastel Card Tokens */
+  --pastel-lime: #dff4a9;
+  --pastel-blue: #bcd9e4;
+  --pastel-purple: #dcb7f7;
+  --pastel-pink: #ffc7cb;
+  --pastel-peach: #ffe5b0;
+  --pastel-mint: #b9edd2;
+
+  /* Spacing & Layout */
+  --container-max: 1120px;
+  --radius-card: 20px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 12px 32px rgba(20, 22, 38, 0.05);
+  --shadow-card-hover: 0 20px 44px rgba(20, 22, 38, 0.1);
+  --shadow-badge: 0 10px 26px rgba(32, 26, 62, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  line-height: 1.15;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-inline: 18px;
+  }
+}
+
+/* Scroll Reveal Animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
