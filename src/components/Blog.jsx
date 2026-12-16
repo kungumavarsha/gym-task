@@ -39,6 +39,12 @@ export default function Blog({ onSelectArticle }) {
         >
           <img
             src={BLOG_ARTICLES.featured.image}
+            srcSet={BLOG_ARTICLES.featured.srcSet}
+            sizes="(max-width: 600px) 100vw, 1072px"
+            width={BLOG_ARTICLES.featured.width}
+            height={BLOG_ARTICLES.featured.height}
+            loading="lazy"
+            decoding="async"
             alt={BLOG_ARTICLES.featured.title}
             className="blog-featured__img"
           />
@@ -98,6 +104,12 @@ export default function Blog({ onSelectArticle }) {
             <div className="blog-blue__media">
               <img
                 src={BLOG_ARTICLES.laziness.image}
+                srcSet={BLOG_ARTICLES.laziness.srcSet}
+                sizes="(max-width: 820px) 100vw, 520px"
+                width={BLOG_ARTICLES.laziness.width}
+                height={BLOG_ARTICLES.laziness.height}
+                loading="lazy"
+                decoding="async"
                 alt="Woman running outdoors"
                 className="blog-blue__img"
               />
@@ -121,6 +133,10 @@ export default function Blog({ onSelectArticle }) {
           >
             <img
               src={BLOG_ARTICLES.pilates.image}
+              width={BLOG_ARTICLES.pilates.width}
+              height={BLOG_ARTICLES.pilates.height}
+              loading="lazy"
+              decoding="async"
               alt="Athletic training posture"
               className="blog-photo-card__img"
             />

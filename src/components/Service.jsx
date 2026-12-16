@@ -29,6 +29,12 @@ export default function Service({ onSelectService }) {
                 <div className="service-card__media-circle">
                   <img
                     src={service.image}
+                    srcSet={service.srcSet}
+                    sizes="(max-width: 600px) 280px, (max-width: 1024px) 45vw, 240px"
+                    width={service.width}
+                    height={service.height}
+                    loading="lazy"
+                    decoding="async"
                     alt={service.title.replace('\n', ' ')}
                     className="service-card__image"
                   />

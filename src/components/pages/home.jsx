@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import Navbar from '../nav';
 import Hero from '../hero';
 import Features from '../Features';
@@ -9,8 +9,9 @@ import Trainers from '../Trainers';
 import Testimonials from '../Testimonials';
 import Blog from '../Blog';
 import Footer from '../Footer';
-import ContactModal from '../Contact';
 import { useScroll } from '../hooks/useScroll';
+
+const ContactModal = lazy(() => import('../Contact'));
 
 export default function Home() {
   const { scrolled, activeSection, scrollToSection } = useScroll();
@@ -58,12 +59,14 @@ export default function Home() {
       />
 
       {modalState && (
-        <ContactModal
-          key={`${modalState.type}-${modalState.presetGoal || modalState.data?.id || 'modal'}`}
-          modalState={modalState}
-          onClose={() => setModalState(null)}
-          onBookTrainerOrService={(preset) => openBookModal(preset)}
-        />
+        <Suspense fallback={null}>
+          <ContactModal
+            key={`${modalState.type}-${modalState.presetGoal || modalState.data?.id || 'modal'}`}
+            modalState={modalState}
+            onClose={() => setModalState(null)}
+            onBookTrainerOrService={(preset) => openBookModal(preset)}
+          />
+        </Suspense>
       )}
     </div>
   );

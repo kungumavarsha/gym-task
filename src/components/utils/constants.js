@@ -102,6 +102,9 @@ export const SERVICES = [
     cardBg: '#DFF4A9',
     ringBg: '#D2EB94',
     image: '/images/service-pt.jpg',
+    srcSet: '/images/service-pt-sm.jpg 540w, /images/service-pt.jpg 1152w',
+    width: 1152,
+    height: 864,
     summary:
       'One-on-one biomechanics assessment, progressive overload programming, and real-time coaching cues.',
     duration: '60 min session',
@@ -113,6 +116,9 @@ export const SERVICES = [
     cardBg: '#BCD9E4',
     ringBg: '#AACAD7',
     image: '/images/service-assessment.jpg',
+    srcSet: '/images/service-assessment-sm.jpg 540w, /images/service-assessment.jpg 1152w',
+    width: 1152,
+    height: 864,
     summary:
       'Complete metabolic, VO2, heart-rate zone, and mobility screening to calibrate your exact training baseline.',
     duration: '45 min diagnostic',
@@ -124,6 +130,8 @@ export const SERVICES = [
     cardBg: '#DCB7F7',
     ringBg: '#CFA2F0',
     image: '/images/blog-pilates.jpg',
+    width: 900,
+    height: 600,
     summary:
       'High-energy small-group HIIT, vinyasa yoga, and athletic conditioning sessions led by specialist coaches.',
     duration: '50 min class',
@@ -135,6 +143,8 @@ export const SERVICES = [
     cardBg: '#FFC7CB',
     ringBg: '#F6B1B7',
     image: '/images/service-nutrition.jpg',
+    width: 800,
+    height: 533,
     summary:
       'Sustainable macro-balanced meal architecture, hydration protocols, and bi-weekly check-ins with sports dietitians.',
     duration: 'Bi-weekly review',
@@ -143,10 +153,37 @@ export const SERVICES = [
 ];
 
 export const CLUB_GALLERY = [
-  { id: 1, src: '/images/club-1.jpg', alt: 'Modern cardio machines row at FitBegin' },
-  { id: 2, src: '/images/club-2.jpg', alt: 'Member resting between bright studio sets' },
-  { id: 3, src: '/images/club-3.jpg', alt: 'Athlete performing cable lat pulldown' },
-  { id: 4, src: '/images/club-4.jpg', alt: 'Core and conditioning studio workout' },
+  {
+    id: 1,
+    src: '/images/club-1.jpg',
+    srcSet: '/images/club-1-sm.jpg 540w, /images/club-1.jpg 1152w',
+    width: 1152,
+    height: 864,
+    alt: 'Modern cardio machines row at FitBegin',
+  },
+  {
+    id: 2,
+    src: '/images/club-2.jpg',
+    srcSet: '/images/club-2-sm.jpg 540w, /images/club-2.jpg 1152w',
+    width: 1152,
+    height: 864,
+    alt: 'Member resting between bright studio sets',
+  },
+  {
+    id: 3,
+    src: '/images/club-3.jpg',
+    srcSet: '/images/club-3-sm.jpg 540w, /images/club-3.jpg 1152w',
+    width: 1152,
+    height: 864,
+    alt: 'Athlete performing cable lat pulldown',
+  },
+  {
+    id: 4,
+    src: '/images/club-4.jpg',
+    width: 800,
+    height: 533,
+    alt: 'Core and conditioning studio workout',
+  },
 ];
 
 export const TRAINERS = [
@@ -155,6 +192,8 @@ export const TRAINERS = [
     name: 'Blake Carter',
     role: 'Strength Coach',
     image: '/images/trainer-1.jpg',
+    width: 800,
+    height: 533,
     experience: '9 yrs experience',
     specialty: 'Powerlifting, Hypertrophy & Athletic Conditioning',
     certifications: ['CSCS', 'USAW Level 2'],
@@ -164,6 +203,8 @@ export const TRAINERS = [
     name: 'Emma Lee',
     role: 'Fitness Coach',
     image: '/images/trainer-2.jpg',
+    width: 800,
+    height: 534,
     experience: '7 yrs experience',
     specialty: 'Functional Mobility, Core & HIIT Conditioning',
     certifications: ['NASM-CPT', 'FRCms'],
@@ -173,6 +214,9 @@ export const TRAINERS = [
     name: 'Ethan Cole',
     role: 'Cardio Coach',
     image: '/images/trainer-3.jpg',
+    srcSet: '/images/trainer-3-sm.jpg 540w, /images/trainer-3.jpg 800w',
+    width: 800,
+    height: 1200,
     experience: '8 yrs experience',
     specialty: 'Endurance Intervals, Metabolic Engine & Sprint Mechanics',
     certifications: ['ACE-CPT', 'EXOS'],
@@ -182,6 +226,9 @@ export const TRAINERS = [
     name: 'Austin Ray',
     role: 'Bodybuilding Coach',
     image: '/images/trainer-4.jpg',
+    srcSet: '/images/trainer-4-sm.jpg 540w, /images/trainer-4.jpg 800w',
+    width: 800,
+    height: 1196,
     experience: '10 yrs experience',
     specialty: 'Body Recomposition, Aesthetics & Progressive Overload',
     certifications: ['IFBB Pro Coach', 'ISSN-SNS'],
@@ -196,6 +243,8 @@ export const TESTIMONIALS = [
     quote:
       '“Joining this gym has been the best decision for my health. The trainers are incredibly supportive, and the group classes keep me motivated every day!”',
     avatar: '/images/avatar-1.jpg',
+    width: 400,
+    height: 600,
     bgGradient: 'linear-gradient(135deg, #FFC8CD 0%, #FFB8C0 55%, #FFD7DA 100%)',
   },
   {
@@ -205,6 +254,8 @@ export const TESTIMONIALS = [
     quote:
       '“The strength and conditioning program here has taken my performance to the next level. I’ve gained muscle, endurance, and confidence!”',
     avatar: '/images/avatar-2.jpg',
+    width: 400,
+    height: 600,
     bgGradient: 'linear-gradient(135deg, #FFE4B3 0%, #FFD694 55%, #FFEDC8 100%)',
   },
   {
@@ -214,6 +265,8 @@ export const TESTIMONIALS = [
     quote:
       '“I love how clean and safe the facility is. The yoga and Zumba classes are perfect for my routine — fun, energizing, and beginner-friendly!”',
     avatar: '/images/avatar-3.jpg',
+    width: 400,
+    height: 600,
     bgGradient: 'linear-gradient(135deg, #BAEDD2 0%, #A6E3C4 55%, #CEF5E0 100%)',
   },
 ];
@@ -236,6 +289,9 @@ export const BLOG_ARTICLES = {
     date: 'May 2, 2024',
     title: 'BEST FULL-BODY HOME GYM MACHINES!',
     image: '/images/blog-featured.jpg',
+    srcSet: '/images/blog-featured-sm.jpg 540w, /images/blog-featured.jpg 1400w',
+    width: 1400,
+    height: 933,
     readTime: '6 min read',
     body: [
       'Building a complete home training corner starts with multi-planar machines that cover push, pull, hinge, and squat patterns without taking over an entire room.',
@@ -282,6 +338,9 @@ export const BLOG_ARTICLES = {
     title: 'OVERCOMING LAZINESS IN SPORTS',
     readTime: '5 min read',
     image: '/images/blog-runner.jpg',
+    srcSet: '/images/blog-runner-sm.jpg 540w, /images/blog-runner.jpg 800w',
+    width: 800,
+    height: 1200,
     body: [
       'What feels like laziness is almost always decision fatigue or an overly steep starting threshold. Shrink the friction to the first 5 minutes.',
       'Lay out your training kit the night before, commit to a 10-minute warm-up rule, and anchor workouts to an existing daily habit.',
@@ -294,6 +353,8 @@ export const BLOG_ARTICLES = {
     title: 'ATHLETIC TRAINING IS BUILT ON HARD STYLES OF TRAINING',
     readTime: '7 min read',
     image: '/images/service-group.jpg',
+    width: 800,
+    height: 504,
     body: [
       'True athletic resilience blends isometric core control with explosive power output and intentional breathwork under fatigue.',
       'Adding controlled Pilates stability work twice a week noticeably improves barbell bracing, hip mobility, and rotational power.',

@@ -31,6 +31,12 @@ export default function Trainers({ onSelectTrainer }) {
                 <div className="trainer-card__halo" aria-hidden="true" />
                 <img
                   src={trainer.image}
+                  srcSet={trainer.srcSet}
+                  sizes="(max-width: 600px) 215px, 215px"
+                  width={trainer.width}
+                  height={trainer.height}
+                  loading="lazy"
+                  decoding="async"
                   alt={`${trainer.name} - ${trainer.role}`}
                   className="trainer-card__image"
                 />

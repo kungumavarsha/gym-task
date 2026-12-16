@@ -72,6 +72,12 @@ export default function Hero() {
           <div className="hero__shield">
             <img
               src="/images/blog-runner.jpg"
+              srcSet="/images/blog-runner-sm.jpg 540w, /images/blog-runner.jpg 800w"
+              sizes="(max-width: 600px) 275px, 320px"
+              width={800}
+              height={1200}
+              fetchPriority="high"
+              decoding="async"
               alt="Athletic woman training outdoors in motion"
               className="hero__athlete"
             />

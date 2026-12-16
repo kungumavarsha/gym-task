@@ -153,6 +153,10 @@ export default function ContactModal({ modalState, onClose, onBookTrainerOrServi
             <div className="modal-trainer-head">
               <img
                 src={modalState.data.image}
+                width={modalState.data.width}
+                height={modalState.data.height}
+                loading="lazy"
+                decoding="async"
                 alt={modalState.data.name}
                 className="modal-trainer-avatar"
               />
@@ -195,6 +199,10 @@ export default function ContactModal({ modalState, onClose, onBookTrainerOrServi
             {modalState.data.image && (
               <img
                 src={modalState.data.image}
+                width={modalState.data.width}
+                height={modalState.data.height}
+                loading="lazy"
+                decoding="async"
                 alt={modalState.data.title}
                 className="modal-article-img"
               />

@@ -28,6 +28,10 @@ export default function Testimonials() {
               <div className="testimonial-card__avatar-wrap">
                 <img
                   src={item.avatar}
+                  width={item.width}
+                  height={item.height}
+                  loading="lazy"
+                  decoding="async"
                   alt={item.name}
                   className="testimonial-card__avatar"
                 />

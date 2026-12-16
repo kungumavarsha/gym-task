@@ -336,11 +336,9 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: linear-gradient(
-    180deg,
-    rgba(139, 128, 199, 0.08) 0%,
-    rgba(92, 83, 133, 0.28) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(139, 128, 199, 0.08) 0%,
+      rgba(92, 83, 133, 0.28) 100%);
   border: 1px solid rgba(255, 255, 255, 0.32);
   pointer-events: none;
 }
@@ -390,13 +388,25 @@
 }
 
 @keyframes floatBadge {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-6px); }
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
 }
 
 @keyframes slowSpin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* =========================
@@ -955,6 +965,8 @@
    ========================= */
 .trainers {
   padding: 36px 0 88px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
 }
 
 .trainers__grid {
@@ -1037,6 +1049,8 @@
    ========================= */
 .testimonials {
   padding: 20px 0 88px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 660px;
 }
 
 .testimonials__grid {
@@ -1050,8 +1064,9 @@
 .testimonial-card {
   position: relative;
   overflow: hidden;
+  min-height: 410px;
   border-radius: 16px;
-  padding: 32px 24px 28px;
+  padding: 42px 26px 36px;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -1107,11 +1122,13 @@
 .testimonial-card__quote {
   position: relative;
   z-index: 1;
-  font-size: 13px;
-  line-height: 1.65;
+  font-size: 13.5px;
+  line-height: 1.7;
   color: #363848;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
   flex: 1;
+  display: flex;
+  align-items: center;
 }
 
 .testimonial-card__stars {
@@ -1144,6 +1161,8 @@
    ========================= */
 .blog {
   padding: 20px 0 96px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1180px;
 }
 
 .blog__header {
@@ -1425,6 +1444,8 @@
 .footer {
   position: relative;
   overflow: hidden;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
   background:
     radial-gradient(circle at 86% 45%, rgba(164, 72, 178, 0.34) 0%, rgba(164, 72, 178, 0) 48%),
     linear-gradient(90deg, #090c15 0%, #0d101d 55%, #1d0f2f 100%);
@@ -1872,6 +1893,7 @@
 }
 
 @media (max-width: 820px) {
+
   .navbar__links,
   .navbar__cta {
     display: none;

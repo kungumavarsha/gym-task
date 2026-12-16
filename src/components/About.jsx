@@ -49,6 +49,12 @@ export default function About({ onLearnMore }) {
           <div className="about-card__media">
             <img
               src="/images/about-studio.jpg"
+              srcSet="/images/about-studio-sm.jpg 540w, /images/about-studio.jpg 864w"
+              sizes="(max-width: 820px) 100vw, 520px"
+              width={864}
+              height={1152}
+              loading="lazy"
+              decoding="async"
               alt="Group fitness step workout class in studio"
               className="about-card__image"
             />

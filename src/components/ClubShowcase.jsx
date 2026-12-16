@@ -44,7 +44,16 @@ export default function ClubShowcase({ onExplore }) {
                   key={photo.id}
                   className={`club-banner__tile club-banner__tile--${index + 1}`}
                 >
-                  <img src={photo.src} alt={photo.alt} />
+                  <img
+                    src={photo.src}
+                    srcSet={photo.srcSet}
+                    sizes="(max-width: 820px) 46vw, 250px"
+                    width={photo.width}
+                    height={photo.height}
+                    loading="lazy"
+                    decoding="async"
+                    alt={photo.alt}
+                  />
                 </div>
               ))}
             </div>
